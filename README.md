@@ -1,6 +1,6 @@
 # Convolutional and recurrent regression
 
-![Ising configurations, the temperatures they were sampled at, the regression result, and the PM2.5 forecast](gif.gif)
+![Ising configurations, the temperatures they were sampled at, seven weeks of sensor traces, and the PM2.5 forecast](gif.gif)
 
 **You pick the architecture from the shape of the data, not from the field it came out
 of.** Two PyTorch notebooks that test that, on two subjects deliberately as far apart as
